@@ -1,0 +1,8 @@
+.book-card {
+  display: block; background: white; padding: 12px; border-radius: 12px;
+  box-shadow: var(--shadow); transition: transform 0.25s;
+}
+.book-card:hover { transform: translateY(-6px); }
+.book-info { padding-top: 10px; }
+.book-info h4 { font-family: Georgia, serif; color: var(--navy); }
+.book-author { color: var(--muted); font-size: 14px; }

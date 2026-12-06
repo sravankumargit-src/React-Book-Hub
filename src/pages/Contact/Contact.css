@@ -1,0 +1,7 @@
+.contact { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: start; }
+.contact-text { color: var(--muted); margin: 10px 0 20px; }
+.contact p { margin-bottom: 8px; }
+
+@media (max-width: 768px) {
+  .contact { grid-template-columns: 1fr; gap: 20px; }
+}

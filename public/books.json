@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Fiction",
+    "year": "1960",
+    "rating": 4.8,
+    "description": "A young girl in the American South watches her father defend a man unjustly accused, learning hard lessons about prejudice and courage.",
+    "cover": ""
+  },
+  {
+    "id": "2",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Fiction",
+    "year": "1925",
+    "rating": 4.3,
+    "description": "Narrator Nick Carraway watches the mysterious millionaire Jay Gatsby chase a dream in the glittering Jazz Age.",
+    "cover": ""
+  },
+  {
+    "id": "3",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genre": "Fiction",
+    "year": "1988",
+    "rating": 4.2,
+    "description": "A shepherd boy travels from Spain to Egypt in search of treasure and learns to follow his dreams.",
+    "cover": ""
+  },
+  {
+    "id": "4",
+    "title": "Life of Pi",
+    "author": "Yann Martel",
+    "genre": "Fiction",
+    "year": "2001",
+    "rating": 4.1,
+    "description": "After a shipwreck, a young man is stranded on a lifeboat in the Pacific Ocean with a Bengal tiger.",
+    "cover": ""
+  },
+  {
+    "id": "5",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "year": "1937",
+    "rating": 4.8,
+    "description": "Bilbo Baggins leaves his comfortable home to join a company of dwarves on a quest to reclaim their treasure from a dragon.",
+    "cover": ""
+  },
+  {
+    "id": "6",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "genre": "Fantasy",
+    "year": "1997",
+    "rating": 4.7,
+    "description": "An orphaned boy discovers he is a wizard and begins his first year at Hogwarts School of Witchcraft and Wizardry.",
+    "cover": ""
+  },
+  {
+    "id": "7",
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Science Fiction",
+    "year": "1949",
+    "rating": 4.7,
+    "description": "In a world of constant surveillance, one man dares to think for himself and quietly rebels against the Party.",
+    "cover": ""
+  },
+  {
+    "id": "8",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Science Fiction",
+    "year": "1965",
+    "rating": 4.6,
+    "description": "On the desert planet Arrakis, young Paul Atreides is pulled into a struggle for the universe's most valuable resource.",
+    "cover": ""
+  },
+  {
+    "id": "9",
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "genre": "Mystery",
+    "year": "1934",
+    "rating": 4.5,
+    "description": "Detective Hercule Poirot must solve a murder aboard a snowbound train where every passenger has a secret.",
+    "cover": ""
+  },
+  {
+    "id": "10",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Romance",
+    "year": "1813",
+    "rating": 4.6,
+    "description": "Elizabeth Bennet and the proud Mr. Darcy navigate manners, money and misunderstandings in Regency England.",
+    "cover": ""
+  },
+  {
+    "id": "11",
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "History",
+    "year": "2011",
+    "rating": 4.4,
+    "description": "A sweeping look at how humans came to dominate the planet, from the Stone Age to the modern era.",
+    "cover": ""
+  },
+  {
+    "id": "12",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Self-Help",
+    "year": "2018",
+    "rating": 4.6,
+    "description": "A practical guide to building good habits and breaking bad ones through small, consistent changes.",
+    "cover": ""
+  }
+]

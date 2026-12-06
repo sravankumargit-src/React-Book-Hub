@@ -1,0 +1,23 @@
+.hero {
+  background: linear-gradient(135deg, var(--navy), var(--navy-light));
+  color: white; text-align: center; padding: 80px 0;
+}
+.hero h1 { color: white; font-size: 44px; margin-bottom: 15px; }
+.hero h1 span { color: var(--amber); }
+.hero p { max-width: 520px; margin: 0 auto 25px; color: #cfd8e3; font-size: 18px; }
+
+.section h2 { margin-bottom: 20px; }
+
+.newsletter {
+  background: var(--navy); color: white; text-align: center;
+  padding: 40px 20px; border-radius: 12px;
+}
+.newsletter h2 { color: white; margin-bottom: 8px; }
+.newsletter p { color: #cfd8e3; margin-bottom: 20px; }
+.newsletter-form { display: flex; gap: 10px; max-width: 450px; margin: 0 auto; }
+.newsletter-error { color: #ffb4a9 !important; margin-top: 10px; margin-bottom: 0 !important; }
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 32px; }
+  .newsletter-form { flex-direction: column; }
+}

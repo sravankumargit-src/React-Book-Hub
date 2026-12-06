@@ -1,0 +1,14 @@
+.details { display: grid; grid-template-columns: 280px 1fr; gap: 40px; align-items: start; }
+.genre-tag {
+  display: inline-block; background: #fbeccc; color: var(--amber-dark);
+  font-weight: bold; font-size: 13px; padding: 3px 12px; border-radius: 20px; margin-bottom: 10px;
+}
+.details-author { color: var(--muted); }
+.details-description { margin: 20px 0; max-width: 600px; font-size: 17px; }
+.status-box { max-width: 260px; }
+.details-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+
+@media (max-width: 768px) {
+  .details { grid-template-columns: 1fr; gap: 20px; }
+  .details-cover { max-width: 220px; margin: 0 auto; }
+}

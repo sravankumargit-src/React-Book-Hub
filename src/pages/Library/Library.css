@@ -1,0 +1,10 @@
+.tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 25px; }
+.tab {
+  padding: 9px 18px; border-radius: 30px; cursor: pointer; font-size: 15px;
+  font-weight: bold; background: white; color: var(--navy); border: 1px solid var(--border);
+}
+.tab:hover { border-color: var(--amber); }
+.tab.active { background: var(--navy); color: white; border-color: var(--navy); }
+
+.library-actions { display: grid; gap: 8px; margin-top: 10px; }
+.library-actions .btn { padding: 8px; font-size: 14px; }

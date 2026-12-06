@@ -1,0 +1,6 @@
+.empty-state {
+  text-align: center; padding: 40px 20px; background: white;
+  border: 2px dashed var(--border); border-radius: 12px;
+}
+.empty-icon { font-size: 48px; }
+.empty-state p { color: var(--muted); margin: 8px 0 18px; }
